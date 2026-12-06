@@ -1,6 +1,7 @@
 # Binaries
 /bin/
 /dist/
+/reach
 *.exe
 *.test
 *.out
